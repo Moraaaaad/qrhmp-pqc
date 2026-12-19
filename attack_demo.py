@@ -1,4 +1,3 @@
-"""عرض للدكتور: بيحاكي 4 هجمات ويثبت إنها بتترفض"""
 import os
 import tempfile
 from crypto_engine import HybridCryptoEngine, load_or_create_identity, verify_server
