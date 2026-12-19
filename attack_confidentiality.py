@@ -1,4 +1,3 @@
-"""عرض للدكتور: هجمات على السرية (Confidentiality) وليه بتفشل"""
 import os
 from cryptography.exceptions import InvalidTag
 from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PublicKey
