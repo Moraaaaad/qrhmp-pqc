@@ -30,7 +30,6 @@ def recv_msg(sock):
 
 
 def receive_loop(sock, crypto):
-    """بيستقبل الرسائل في الخلفية، فالطرفين يقدروا يبعتوا في أي وقت"""
     try:
         while True:
             data = recv_msg(sock)
