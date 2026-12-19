@@ -3,7 +3,6 @@
 شات بين Server وClient بتبادل مفاتيح هجين (ML-KEM-768 + X25519) وتشفير AES-256-GCM.
 
 ## التشغيل
-1. فك الضغط، وفي VS Code اختار File > Open Folder وافتح فولدر QRHMP (اللي جواه server.py).
 2. افتح Terminal > New Terminal واكتب كل أمر لوحده:
 
 ```
@@ -19,4 +18,6 @@ python -m venv venv
 ```
 
 4. اكتب رسالة في أي ناحية ودوس Enter. للخروج اكتب exit.
-
+5. to simulate the attacks open powershell
+.\venv\Scripts\python.exe attack_demo.py
+.\venv\Scripts\python.exe attack_confidentiality.py
